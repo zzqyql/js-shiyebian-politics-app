@@ -1,0 +1,28 @@
+{
+  "examName": "江苏省事业单位统考",
+  "targetDate": null,
+  "targetDateNotice": "2027 年考试日期待官方公布",
+  "module": "政治模块（首期）",
+  "politicsFiles": [
+    {
+      "id": "marxism",
+      "title": "马克思主义哲学",
+      "subtitle": "物质意识 · 联系发展 · 实践认识 · 诗词古语",
+      "file": "./data/politics/marxism.json"
+    },
+    {
+      "id": "xi-thought",
+      "title": "习思想与马中化",
+      "subtitle": "核心要义 · 战略布局 · 重要论述",
+      "file": "./data/politics/xi-thought.json"
+    }
+  ],
+  "currentAffairsMonths": [
+    {
+      "id": "2026-12",
+      "title": "2026年江苏与国家时政（20题）",
+      "subtitle": "中央经济工作会议 · 省十五次党代会 · 省两会 · 一号文件",
+      "file": "./data/current-affairs/2026-12.json"
+    }
+  ]
+}

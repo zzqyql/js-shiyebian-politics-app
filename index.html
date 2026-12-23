@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="苏编政治" />
+  <meta name="theme-color" content="#1d4ed8" />
+  <title>江苏事业编统考 · 政治刷题</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./assets/icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- 顶部栏 -->
+    <header class="topbar">
+      <div class="topbar-title-wrap">
+        <button id="backBtn" class="icon-btn hidden" aria-label="返回">←</button>
+        <h1 id="pageTitle">苏编政治通</h1>
+      </div>
+      <span id="countdownBadge" class="badge">考试日期待公布</span>
+    </header>
+
+    <!-- 主内容区 -->
+    <main id="mainContent" class="main-content">
+      <!-- 动态渲染 -->
+    </main>
+
+    <!-- 底部导航栏（iPhone 安全区适配） -->
+    <nav class="tabbar" id="tabbar">
+      <button class="tab-item active" data-tab="home">
+        <span class="tab-icon">🏠</span>
+        <span class="tab-label">首页</span>
+      </button>
+      <button class="tab-item" data-tab="current">
+        <span class="tab-icon">📰</span>
+        <span class="tab-label">江苏时政</span>
+      </button>
+      <button class="tab-item" data-tab="mistakes">
+        <span class="tab-icon">📕</span>
+        <span class="tab-label">错题本</span>
+      </button>
+      <button class="tab-item" data-tab="favorites">
+        <span class="tab-icon">⭐</span>
+        <span class="tab-label">收藏</span>
+      </button>
+    </nav>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

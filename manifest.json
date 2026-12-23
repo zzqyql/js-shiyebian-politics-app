@@ -1,0 +1,17 @@
+{
+  "name": "江苏事业编统考 · 政治刷题",
+  "short_name": "苏编政治",
+  "description": "面向江苏省事业单位统考的政治模块刷题与江苏时政按月更新 PWA 应用",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
