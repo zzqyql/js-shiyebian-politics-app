@@ -363,18 +363,18 @@ function renderHome() {
     </div>
 
     <div class="section-title">
-      <span>基础理论板块</span>
+      <span>政治专项题库</span>
       <span class="small-note">含组合序号与诗词古语</span>
     </div>
     ${cardsHtml}
 
     <div class="card">
       <div class="module-info">
-        <h3>政治与时政混合练习</h3>
-        <p>混合当前已收录的马哲、习思想与江苏时政题目</p>
+        <h3>全题库综合练习</h3>
+        <p>汇总所有理论专项与江苏时政题目进行练习</p>
       </div>
       <div class="module-actions">
-          <button class="btn btn-primary" id="startAllQuiz">开始混合练习（${state.allQuestions.length}题）</button>
+          <button class="btn btn-primary" id="startAllQuiz">开始全题库综合练习（${state.allQuestions.length}题）</button>
       </div>
     </div>
   `;
@@ -450,7 +450,7 @@ function bindModuleButtons() {
   });
   const allBtn = document.getElementById('startAllQuiz');
   if (allBtn) {
-    allBtn.addEventListener('click', () => startQuiz('政治与时政混合练习', state.allQuestions));
+    allBtn.addEventListener('click', () => startQuiz('全题库综合练习', state.allQuestions));
   }
 
   document.getElementById('exportProgressBtn')?.addEventListener('click', exportUserData);

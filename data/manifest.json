@@ -12,9 +12,21 @@
     },
     {
       "id": "xi-thought",
-      "title": "习思想与马中化",
-      "subtitle": "核心要义 · 战略布局 · 重要论述",
+      "title": "习近平新时代中国特色社会主义思想",
+      "subtitle": "核心要义 · 中国式现代化 · 发展与安全",
       "file": "./data/politics/xi-thought.json"
+    },
+    {
+      "id": "marxism-china",
+      "title": "马克思主义中国化",
+      "subtitle": "理论成果 · 历史进程 · 实践发展",
+      "file": "./data/politics/marxism-china.json"
+    },
+    {
+      "id": "politics-mixed",
+      "title": "政治与时政混合练习",
+      "subtitle": "哲学原理 · 党的创新理论 · 时政政策",
+      "file": "./data/politics/politics-mixed.json"
     }
   ],
   "currentAffairsMonths": [

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'js-syb-politics-v2';
+const CACHE_NAME = 'js-syb-politics-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
